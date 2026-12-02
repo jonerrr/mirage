@@ -1,7 +1,7 @@
 # used to test mirage with plex and jellyfin, not intended for production use
 services:
   mirage:
-    image: ghcr.io/jonerrr/mirage:latest
+    image: ghcr.io/jonerrr/mirage:latest@sha256:38e0c7d4e87048f362712325c5cd0dbaf17aea18f00624d05f60265d59a6783c
     # build: .
     container_name: mirage
     environment:
