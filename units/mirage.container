@@ -9,7 +9,7 @@ Wants=network-online.target
 
 [Container]
 ContainerName=mirage
-Image=ghcr.io/jonerrr/mirage:latest
+Image=ghcr.io/jonerrr/mirage:latest@sha256:38e0c7d4e87048f362712325c5cd0dbaf17aea18f00624d05f60265d59a6783c
 EnvironmentFile=./.env.mirage
 Environment=LISTEN=0.0.0.0:8080
 Environment=MIRAGE_TV_CATALOG_PATH=/data/tv_catalog.rkyv
